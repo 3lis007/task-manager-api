@@ -59,4 +59,4 @@ Then open http://127.0.0.1:8000/docs to try the API.
 
 ## Notes
 
-Tasks are stored in memory, so they reset when the server restarts. A database (such as SQLite) could be added as a next step.
+Tasks are stored in memory, so they reset when the server restarts. A database (such as SQLite) could also be added if it is wanted.
