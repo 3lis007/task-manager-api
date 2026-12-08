@@ -21,7 +21,7 @@ A simple REST API built with **FastAPI** to create, read, update, and delete tas
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/task-manager-api.git
+git clone https://github.com/3lis007/task-manager-api.git
 cd task-manager-api
 ```
 
